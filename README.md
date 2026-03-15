@@ -42,29 +42,6 @@ M(q)\ddot{q} + C(q,\dot{q})\dot{q} + G(q) = \tau
 
 ---
 
-# Control Method
-
-The controller used is **Computed Torque Control (Inverse Dynamics Control)**.
-
-Control law:
-
-\[
-\tau = M(q)(\ddot{q}_d + K_p e + K_d \dot{e}) + C(q,\dot{q})\dot{q} + G(q)
-\]
-
-where
-
-- \( e = q_d - q \)
-- \( \dot{e} = \dot{q}_d - \dot{q} \)
-
-This approach compensates nonlinear dynamics and results in a **linear error dynamics**:
-
-\[
-\ddot{e} + K_d \dot{e} + K_p e = 0
-\]
-
----
-
 # Trajectory
 
 The robot follows a **circular trajectory** in Cartesian space.
